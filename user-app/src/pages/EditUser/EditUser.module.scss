@@ -1,0 +1,100 @@
+@use "../../styles/shared" as *;
+
+.layout {
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding-bottom: 40px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 40px;
+  transition: all $transition-base;
+
+  @media (max-width: 1160px) {
+    display: flex;
+    flex-direction: column;
+    gap: 32px
+  }
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  height: fit-content;
+  padding: 40px;
+
+  .sidebarImage img {
+    width: 100%;
+    height: 485px;
+    object-fit: cover;
+  }
+
+  .sideNav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  transition: all $transition-base;
+
+  @media (max-width: 768px) {
+    gap: 20px;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 420px;
+    transition: all $transition-base;
+
+    @media (max-width: 768px) {
+      gap: 24px;
+    }
+  }
+
+  .buttonSave{
+    @media (max-width: 768px) {
+      button{
+        display: flex;
+        width: 100%;
+      }
+    }
+  }
+}
+
+.fieldsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: all $transition-base;
+
+  @media (max-width: 768px) {
+    gap: 20px;
+  }
+}
