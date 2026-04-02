@@ -1,0 +1,84 @@
+@use "../../styles/shared" as *;
+
+.header {
+  width: 100%;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 150px;
+  background-color: $color-white;
+  transition: all $transition-base;
+
+  @media (max-width: 768px) {
+    height: 50px;
+    padding: 11px 16px;
+  }
+}
+
+.logoGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+   text-decoration: none;
+  
+  .logoText {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 81%;
+    color: #333153;
+    
+    span {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  .iconGroup {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  @media (max-width: 768px) {
+    .iconGroup {
+      display: none;
+    }
+  }
+
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+
+  img {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  span {
+    @include text-medium-16;
+  }
+
+  @media (max-width: 768px) {
+    span {
+      display: none;
+    }
+    img {
+      width: 28px;
+      height: 28px;
+    }
+  }
+}
