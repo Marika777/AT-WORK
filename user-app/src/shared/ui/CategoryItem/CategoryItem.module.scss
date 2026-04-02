@@ -1,0 +1,44 @@
+@use "../../../styles/shared" as *;
+
+.category {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all $transition-base;
+  color: $color-gray;
+  border-bottom: 1px solid $color-light-gray;
+  
+  &.desktop {
+    @include text-medium-16;
+    padding-bottom: 12px;
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    &.active {
+      color: $color-black;
+
+      &:hover {
+        color: $color-accent;
+      }
+    }
+  }
+
+  &.mobile {
+    @include text-medium-14;
+    padding-bottom: 8px;
+
+    &.active {
+      color: $color-black;
+    }
+    
+    @media (hover: none) {
+      &:hover { color: inherit; }
+    }
+  }
+}
