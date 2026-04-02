@@ -1,0 +1,57 @@
+@use "../../../styles/shared" as *;
+
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.trigger {
+  cursor: pointer;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background-color: $color-white;
+  box-shadow: 0 0 2px 0 #5a5a5a;
+  border-radius: 12px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &.desktop {
+    width: 200px;
+  }
+
+  &.mobile {
+    width: 160px;
+  }
+}
+
+.item {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: $color-black;
+  cursor: pointer;
+  transition: all $transition-base;
+  white-space: nowrap;
+
+  &.desktop {
+    @include text-medium-16;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  &.mobile {
+    @include text-medium-14;
+    
+    &:active {
+      background-color: $color-bg;
+    }
+  }
+}
