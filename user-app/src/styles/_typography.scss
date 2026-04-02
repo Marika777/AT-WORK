@@ -1,0 +1,66 @@
+@mixin title-semibold-24 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+// Desktop
+@mixin headline-semibold-20 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+@mixin text-semibold-18 { 
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@mixin text-medium-18 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+@mixin text-semibold-16 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@mixin text-medium-16 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@mixin caption-regular-14 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+//Mobile
+@mixin headline-semibold-18 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@mixin text-semibold-16 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@mixin text-medium-16 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@mixin text-semibold-14 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@mixin text-medium-14 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@mixin caption-semibold-10 {
+  font-size: 10px;
+  font-weight: 600;
+}
