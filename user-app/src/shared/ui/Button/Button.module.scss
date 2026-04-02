@@ -1,0 +1,34 @@
+@use "../../../styles/shared" as *;
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  border: none;
+  background-color: $color-black;
+  color: $color-white;
+  cursor: pointer;
+  transition: background-color $transition-base;
+  padding: 12px 42px;
+
+  &.desktop {
+    @include text-semibold-16;
+  }
+
+  &.mobile {
+    @include text-semibold-14;
+  }
+
+ 
+  &:hover {
+    background-color: $color-bg;
+    color: $color-dark-gray;
+  }
+  
+  &:disabled {
+    background-color: $color-black;
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
