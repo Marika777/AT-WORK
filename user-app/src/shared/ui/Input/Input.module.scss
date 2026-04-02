@@ -1,0 +1,96 @@
+@use "../../../styles/shared" as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+
+  .label {
+    color: $color-black;
+    transition: all $transition-base;
+  }
+
+  .input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+
+    &::placeholder {
+      color: $color-dark-gray;
+    }
+  }
+
+  .errorText {
+    color: red;
+    margin-left: 16px;
+  }
+
+  &.desktop {
+    .label {
+      @include text-semibold-18;
+    }
+    .input {
+      @include text-medium-16;
+    }
+    .errorText {
+      @include caption-regular-14;
+    }
+  }
+
+  &.mobile {
+    .label {
+      @include text-semibold-16;
+    }
+    .input {
+      @include text-medium-14;
+    }
+    .errorText {
+      @include caption-semibold-10;
+    }
+  }
+}
+
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  border-radius: 50px;
+  padding: 0 8px 0 16px;
+  border: 2px solid $color-light-gray;
+  transition: all $transition-base;
+
+  .input {
+    color: $color-dark-gray;
+    padding: 10px 0;
+  }
+  
+
+  &.active {
+    .input {
+      color: $color-dark-gray;
+    }
+  }
+
+  &.done {
+    .input {
+      color: $color-black;
+    }
+  }
+}
+
+.clearBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  cursor: pointer;
+  margin-left: 8px;
+
+  .clearBtnIcon{
+    color: $color-dark-gray;
+  }
+}
